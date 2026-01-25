@@ -1,1 +1,24 @@
-console.log("Olá povo")
+//Projeto DIO ( Lógica de programação )
+
+let nomeHeroi = "Trynda";
+let xpHeroi = 5930;
+let eloHeroi = "";
+
+if (xpHeroi < 1000){
+	eloHeroi = "Ferro"
+} else if (xpHeroi >= 1001 && xpHeroi <= 2000){
+	eloHeroi = "Bronze";
+} else if (xpHeroi >= 2001 && xpHeroi <= 5000){
+	eloHeroi = "Prata";
+} else if (xpHeroi >= 5001 && xpHeroi <= 8000){
+	eloHeroi = "Ouro";
+} else if (xpHeroi >= 8001 && xpHeroi <= 9000){
+	eloHeroi = "Platina";
+} else if (xpHeroi >= 9001 && xpHeroi <= 10000){
+	eloHeroi = "Imortal";
+} else {
+	eloHeroi = "Radiante";
+}
+
+console.log("O " + nomeHeroi + " está no " + eloHeroi + " com " + xpHeroi + " de XP.");
+
